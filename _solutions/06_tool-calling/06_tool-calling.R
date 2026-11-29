@@ -25,7 +25,7 @@ country_spending_tool <- tool(
       "The country name, e.g. 'Japan'",
       required = TRUE
     ),
-    year = type_integer(
+    year_ = type_integer(
       "The year of data to retrieve, e.g. 2020",
       required = TRUE
     )
